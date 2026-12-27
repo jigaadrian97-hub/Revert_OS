@@ -1,0 +1,10 @@
+#!/bin/sh
+set -e
+
+echo 'REVERT OS' > /etc/hostname
+
+echo 'es_ES.UTF-8 UTF-8' >> /etc/locale.gen
+locale-gen
+update-locale LANG=es_ES.UTF-8
+
+systemctl enable sddm || true
