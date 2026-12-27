@@ -6,7 +6,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 360
 
     steps:
       - name: Download project
@@ -17,19 +16,16 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y live-build debootstrap xorriso squashfs-tools
 
-      - name: Configure REVERT OS
+      - name: Configure
         run: |
           chmod +x auto/config
-          chmod +x config/hooks/live/*.hook.chroot
           sudo lb config
 
-      - name: Build ISO
+      - name: Build REVERT OS
         run: sudo lb build
 
-      - name: Save ISO
+      - name: Upload ISO
         uses: actions/upload-artifact@v4
         with:
           name: REVERT-OS-1.0-ISO
           path: "*.iso"
-          if-no-files-found: error
-          retention-days: 7
