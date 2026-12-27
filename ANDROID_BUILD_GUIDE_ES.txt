@@ -1,0 +1,23 @@
+CONSTRUIR REVERT OS DESDE ANDROID USANDO GITHUB ACTIONS
+
+Necesitas navegador Android y una cuenta de GitHub. No necesitas instalar Winlator
+ni Termux para este método.
+
+1. Entra en github.com y crea una cuenta/inicia sesión.
+2. Crea un repositorio nuevo, por ejemplo: revert-os.
+3. En el repositorio, usa Add file > Upload files y sube TODO el contenido
+   descomprimido del ZIP, incluidos los archivos y carpetas ocultos.
+   IMPORTANTE: asegúrate de que .github/workflows/build-iso.yml también se sube.
+4. Pulsa Commit changes.
+5. Abre la pestaña Actions del repositorio.
+6. Selecciona "Build REVERT OS ISO" y pulsa "Run workflow".
+7. Espera a que termine. Si aparece un error, la compilación no ha terminado.
+8. Si termina en verde, abre la ejecución y descarga el artefacto
+   REVERT-OS-1.0-ISO desde Artifacts.
+
+NOTAS IMPORTANTES
+- GitHub Actions compila en sus servidores; el móvil solo controla el proceso.
+- El artefacto solo aparecerá si la compilación termina correctamente.
+- Este kit es un punto de partida y puede necesitar correcciones tras el primer
+  intento. No se garantiza todavía que la ISO arranque o funcione en el Lenovo.
+- No instales la ISO ni borres discos hasta probarla primero.

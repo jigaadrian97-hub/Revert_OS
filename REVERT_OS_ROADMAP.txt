@@ -1,0 +1,27 @@
+REVERT OS 1.0 — PLAN DE DESARROLLO
+
+FASE 1 — Base arrancable
+[ x ] Definir Debian 64 bits + KDE Plasma
+[ x ] Crear lista inicial de paquetes
+[ x ] Preparar configuración de idioma y arranque Live
+[ ] Compilar ISO
+[ ] Probar arranque UEFI y Legacy BIOS
+
+FASE 2 — Identidad visual
+[ ] Crear tema REVERT Neon Glass
+[ ] Aplicar fondo de pantalla definitivo
+[ ] Crear iconos y cursores propios
+[ ] Configurar panel inferior y menú de aplicaciones
+[ ] Crear pantalla de inicio REVERT
+
+FASE 3 — Aplicaciones REVERT
+[ ] REVERT Settings
+[ ] REVERT Welcome
+[ ] REVERT Store
+[ ] REVERT Control Center
+
+FASE 4 — Validación
+[ ] Comprobar Wi-Fi, sonido, gráficos y suspensión
+[ ] Medir uso de RAM y espacio
+[ ] Probar instalación en hardware compatible
+[ ] Publicar REVERT OS 1.0
